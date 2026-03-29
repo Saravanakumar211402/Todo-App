@@ -17,7 +17,7 @@ a solid beginner project to showcase backend + frontend integration.
 ---
 
 ##  Tech Stack
-- **Backend:** Spring Boot, JPA, H2 Database  
+- **Backend:** Spring Boot, JPA, MySql  
 - **Frontend:** Thymeleaf, HTML, CSS  
 - **Tools:** Maven, IntelliJ IDEA, Postman  
 
